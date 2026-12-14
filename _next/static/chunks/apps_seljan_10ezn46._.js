@@ -1,4 +1,366 @@
 (globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/apps/seljan/components/ClientWork.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ClientWork",
+    ()=>ClientWork
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$seljan$2f$content$2f$clients$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/apps/seljan/content/clients.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+;
+function ClientWork() {
+    _s();
+    const items = __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$seljan$2f$content$2f$clients$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["clientWork"].items;
+    const count = items.length;
+    const [active, setActive] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const featured = items[active] ?? items[0];
+    const panelId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useId"])();
+    const tabsRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])([]);
+    function select(index, moveFocus = false) {
+        const next = (index + count) % count;
+        setActive(next);
+        if (moveFocus) tabsRef.current[next]?.focus();
+    }
+    function onStripKeyDown(event) {
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+            event.preventDefault();
+            select(active + 1, true);
+            return;
+        }
+        if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+            event.preventDefault();
+            select(active - 1, true);
+            return;
+        }
+        if (event.key === "Home") {
+            event.preventDefault();
+            select(0, true);
+            return;
+        }
+        if (event.key === "End") {
+            event.preventDefault();
+            select(count - 1, true);
+        }
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+        className: "clients-band",
+        id: "clients",
+        "aria-labelledby": "clients-heading",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "wrap clients-layout",
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
+                    className: "clients-head",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            className: "eyebrow",
+                            children: __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$seljan$2f$content$2f$clients$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["clientWork"].eyebrow
+                        }, void 0, false, {
+                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                            lineNumber: 49,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                            id: "clients-heading",
+                            children: __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$seljan$2f$content$2f$clients$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["clientWork"].title
+                        }, void 0, false, {
+                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                            lineNumber: 50,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            children: __TURBOPACK__imported__module__$5b$project$5d2f$apps$2f$seljan$2f$content$2f$clients$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["clientWork"].lede
+                        }, void 0, false, {
+                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                            lineNumber: 51,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                    lineNumber: 48,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "clients-showroom",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "clients-feature",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "clients-stage",
+                                    role: "tabpanel",
+                                    id: panelId,
+                                    "aria-labelledby": `clients-tab-${active}`,
+                                    children: [
+                                        items.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: index === active ? "clients-slide is-active" : "clients-slide",
+                                                "aria-hidden": index !== active,
+                                                "data-name": item.name,
+                                                "data-copy": item.copy,
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                                    src: item.image,
+                                                    alt: index === active ? item.alt : "",
+                                                    fill: true,
+                                                    unoptimized: true,
+                                                    sizes: "(max-width: 900px) 100vw, 1280px",
+                                                    style: {
+                                                        objectFit: "cover"
+                                                    }
+                                                }, void 0, false, {
+                                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                    lineNumber: 70,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, item.name, false, {
+                                                fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                lineNumber: 63,
+                                                columnNumber: 17
+                                            }, this)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            className: "clients-index",
+                                            "aria-hidden": "true",
+                                            children: [
+                                                String(active + 1).padStart(2, "0"),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    children: [
+                                                        " / ",
+                                                        String(count).padStart(2, "0")
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                    lineNumber: 82,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                            lineNumber: 80,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "clients-stage-nav",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                    type: "button",
+                                                    className: "clients-nav",
+                                                    onClick: ()=>select(active - 1),
+                                                    "aria-label": "Previous part",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Chevron, {
+                                                        direction: "prev"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                        lineNumber: 91,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                    lineNumber: 85,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                    type: "button",
+                                                    className: "clients-nav",
+                                                    onClick: ()=>select(active + 1),
+                                                    "aria-label": "Next part",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Chevron, {
+                                                        direction: "next"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                        lineNumber: 99,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                    lineNumber: 93,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                            lineNumber: 84,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                    lineNumber: 56,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "clients-caption",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                            children: featured.name
+                                        }, void 0, false, {
+                                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                            lineNumber: 105,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: featured.copy
+                                        }, void 0, false, {
+                                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                            lineNumber: 106,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                    lineNumber: 104,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                            lineNumber: 55,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "clients-strip",
+                            role: "tablist",
+                            "aria-label": "Parts we can build",
+                            onKeyDown: onStripKeyDown,
+                            children: items.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                    ref: (node)=>{
+                                        tabsRef.current[index] = node;
+                                    },
+                                    type: "button",
+                                    role: "tab",
+                                    id: `clients-tab-${index}`,
+                                    "aria-selected": index === active,
+                                    "aria-controls": panelId,
+                                    tabIndex: index === active ? 0 : -1,
+                                    className: index === active ? "is-active" : undefined,
+                                    "data-name": item.name,
+                                    "data-copy": item.copy,
+                                    onClick: ()=>select(index),
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            className: "clients-strip-photo",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                                src: item.image,
+                                                alt: "",
+                                                fill: true,
+                                                unoptimized: true,
+                                                sizes: "180px",
+                                                style: {
+                                                    objectFit: "cover"
+                                                }
+                                            }, void 0, false, {
+                                                fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                                lineNumber: 134,
+                                                columnNumber: 19
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                            lineNumber: 133,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            className: "clients-strip-label",
+                                            children: item.name
+                                        }, void 0, false, {
+                                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                            lineNumber: 143,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, item.name, true, {
+                                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                                    lineNumber: 117,
+                                    columnNumber: 15
+                                }, this))
+                        }, void 0, false, {
+                            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                            lineNumber: 110,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                    lineNumber: 54,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "clients-foot",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                        className: "btn btn-primary",
+                        href: "/contact",
+                        children: "Start a project"
+                    }, void 0, false, {
+                        fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                        lineNumber: 150,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+                    lineNumber: 149,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+            lineNumber: 47,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+        lineNumber: 46,
+        columnNumber: 5
+    }, this);
+}
+_s(ClientWork, "3kQAOakEwo/0uWAIjAIhGbjKqe4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useId"]
+    ];
+});
+_c = ClientWork;
+function Chevron({ direction }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        width: "22",
+        height: "22",
+        "aria-hidden": "true",
+        children: direction === "prev" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+            fill: "currentColor",
+            d: "M15.5 4.5 8 12l7.5 7.5 1.5-1.5L11 12l6-6z"
+        }, void 0, false, {
+            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+            lineNumber: 163,
+            columnNumber: 9
+        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+            fill: "currentColor",
+            d: "M8.5 4.5 16 12l-7.5 7.5-1.5-1.5 6-6-6-6z"
+        }, void 0, false, {
+            fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+            lineNumber: 165,
+            columnNumber: 9
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/apps/seljan/components/ClientWork.tsx",
+        lineNumber: 161,
+        columnNumber: 5
+    }, this);
+}
+_c1 = Chevron;
+var _c, _c1;
+__turbopack_context__.k.register(_c, "ClientWork");
+__turbopack_context__.k.register(_c1, "Chevron");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
 "[project]/apps/seljan/components/ContactForm.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -768,6 +1130,77 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
 }),
+"[project]/apps/seljan/content/clients.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * Homepage “parts we can build” gallery.
+ *
+ * Photos are stand-ins until Mallory adds shots of actual parts.
+ * Swap `image` / `alt` / `width` / `height` here — labels stay on the part name.
+ */ __turbopack_context__.s([
+    "clientWork",
+    ()=>clientWork
+]);
+const clientWork = {
+    eyebrow: "Contract manufacturing",
+    title: "Parts we can build",
+    lede: "We tool, mold, and fabricate a wide range of parts — hollow plastics, welded metal, and finished assemblies — for other companies to take to market. Here is a sample from the plant.",
+    items: [
+        {
+            name: "Pivot tires",
+            copy: "No-flat polymer irrigation tires built for mud, sun, and long seasons in the field.",
+            image: "/images/products/slides/mach2/pivot.webp",
+            alt: "Center-pivot irrigation system running on no-flat polymer tires in a field",
+            width: 1920,
+            height: 1082
+        },
+        {
+            name: "Rotomolded bins",
+            copy: "Hollow material-handling bins and housings — molds built in-house, then run in our plastics cells.",
+            image: "/images/plastics-15.webp",
+            alt: "Rotomolded material-handling bins produced at Seljan",
+            width: 1600,
+            height: 900
+        },
+        {
+            name: "Stainless tanks",
+            copy: "Seam-welded stainless vessels and tank shells for food, filtration, and industrial lines.",
+            image: "/images/process-12.webp",
+            alt: "TIG-welded stainless steel tank shells for process equipment",
+            width: 1600,
+            height: 900
+        },
+        {
+            name: "Site furnishings",
+            copy: "Commercial receptacles and outdoor products built to take weather, campuses, and public use.",
+            image: "/images/products/slides/kolorcans/wittick.webp",
+            alt: "Colorful commercial trash receptacles installed at an outdoor park shelter",
+            width: 1920,
+            height: 1440
+        },
+        {
+            name: "Custom coolers",
+            copy: "Rotomolded coolers and branded pieces for outdoor use, events, and promotional lines.",
+            image: "/images/products/slides/c3/flag-cruiser-pool.webp",
+            alt: "Custom rotomolded cooler with an American flag graphic beside a swimming pool",
+            width: 1920,
+            height: 1440
+        },
+        {
+            name: "Polymer vaults",
+            copy: "Finished polymer assemblies built to spec — including double-wall memorial vaults.",
+            image: "/images/products/slides/fh-noble/five-vault-lineup.webp",
+            alt: "Lineup of polymer urn vaults manufactured for F.H. Noble",
+            width: 1920,
+            height: 1280
+        }
+    ]
+};
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
 ]);
 
-//# sourceMappingURL=apps_seljan_components_1f4s-8d._.js.map
+//# sourceMappingURL=apps_seljan_10ezn46._.js.map
